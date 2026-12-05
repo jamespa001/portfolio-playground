@@ -2,6 +2,47 @@ import { Project } from '@/types/project';
 
 export const projectsData: Project[] = [
   {
+    id: 'snapui-tailwind',
+    title: 'SnapUI Layout Builder',
+    category: 'React & TypeScript',
+    description:
+      'A visual drag-and-drop UI layout builder for assembling responsive layouts and exporting clean Tailwind CSS, HTML, and JSX.',
+    longDescription:
+      'Engineered with React, TypeScript, and Tailwind CSS, SnapUI provides a visual workspace for arranging components, refining styles, and exporting clean Tailwind CSS, HTML, and JSX deployed on Vercel.',
+    techStack: [
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Drag-and-Drop Builder',
+      'Vercel',
+    ],
+    liveUrl: 'https://snapui.jpbuildlabs.com/',
+    imageUrl: '/images/projects/snapui/quick-start-01-1.png',
+    views: [
+      {
+        image: '/images/projects/snapui/quick-start-01-1.png',
+        label: '01 / Drop and Resize a Card Container',
+        desc: 'Drop a card container onto the canvas and resize it to establish the layout structure.',
+      },
+      {
+        image: '/images/projects/snapui/quick-start-02-4.png',
+        label: '02 / Drop an Image Inside the Card',
+        desc: 'Place an image element inside the card container to build out visual content.',
+      },
+      {
+        image: '/images/projects/snapui/quick-start-03-1.png',
+        label: '03 / Adjust Sizing, Border, and Color',
+        desc: 'Fine-tune element sizing, borders, and colors for clean visual hierarchy.',
+      },
+      {
+        image: '/images/projects/snapui/quick-start-04-1.png',
+        label: '04 / Generate and Copy HTML or JSX',
+        desc: 'Generate and copy production-ready HTML, JSX, and Tailwind CSS output.',
+      },
+    ],
+    featured: true,
+  },
+  {
     id: 'skinstric-ai',
     title: 'Skinstric AI Skincare Application',
     category: 'Next.js & React',

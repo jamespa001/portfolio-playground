@@ -169,14 +169,16 @@ export default function ProjectGrid() {
                       </a>
                     )}
 
-                    <a
-                      href={project.githubUrl || 'https://github.com'}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-sm font-semibold bg-slate-900 hover:bg-slate-800 text-slate-200 px-6 py-3 rounded-xl transition-all border border-slate-800 flex items-center gap-2"
-                    >
-                      <span>GitHub Repository</span>
-                    </a>
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-sm font-semibold bg-slate-900 hover:bg-slate-800 text-slate-200 px-6 py-3 rounded-xl transition-all border border-slate-800 flex items-center gap-2"
+                      >
+                        <span>GitHub Repository</span>
+                      </a>
+                    )}
                   </div>
                 </div>
 
